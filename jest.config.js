@@ -29,7 +29,7 @@ const config = {
   coveragePathIgnorePatterns: [
     ".*/tests/unit/factory..*.js",
     ".*/node_modules",
-    ".*/tests/unit"
+    ".*/tests/unit",
   ],
 
   // Indicates which provider should be used to instrument code for coverage
