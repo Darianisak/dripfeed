@@ -23,7 +23,7 @@ describe("_Targets", () => {
 describe("_Pages", () => {
   describe("enumArrays", () => {
     test("ensures 'HOME' has the expected array", () => {
-      expect(mutate.Pages.HOME).toEqual([mutate.Targets.DRAWER_REELS]);
+      expect(mutate.Pages.HOME).toEqual([mutate.Targets.DRAWER_REELS, mutate.Targets.FEED_VIDEOS]);
     });
   });
 });

@@ -12,6 +12,10 @@ RSpec.describe "instagram/web/homepage", type: :feature do
       it "has a reels button" do
         expect(page.body).to have_link(href: "/reels/")
       end
+
+      it "has video content" do
+        expect(page.body).to have_css("div[aria-label='Video player']")
+      end
     end
   end
 
@@ -23,6 +27,10 @@ RSpec.describe "instagram/web/homepage", type: :feature do
     context "with a modified page" do
       it "does not have a reels button" do
         expect(page.body).to have_no_link(href: "/reels/")
+      end
+
+      it "has hidden video content" do
+        expect(page).to have_css("div[aria-label='Video player']", visible: :hidden)
       end
     end
   end
